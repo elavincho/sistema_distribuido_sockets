@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="80" height="80" alt="ifts-29"/>
+
 # Sistema Distribuido Basado en Sockets con Workers y Cola de Mensajes
 
 Arquitectura cliente-servidor distribuida de alto rendimiento diseñada para la ingesta masiva de tareas vía TCP Sockets, balanceo de carga L4/L7, desacoplamiento asíncrono con RabbitMQ, procesamiento concurrente en pools de hilos (ThreadPoolExecutor) y almacenamiento persistente distribuido (PostgreSQL y S3/MinIO).
