@@ -360,6 +360,7 @@ Las pruebas cubren:
 3. **Picos de Demanda (Backpressure)**: La cola RabbitMQ amortigua el tráfico absorbiendo miles de tareas en cola mientras los workers procesan a capacidad nominal constante sin agotar los recursos del servidor socket.
 4. **Almacenamiento Separado**: PostgreSQL maneja consultas ACID ultrarrápidas de índices y estado, mientras que S3 absorbe los GBs de datos binarios resultantes.
 
+---
 
 <div align="center">
             <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="30" height="30" alt="ifts-29"/>
