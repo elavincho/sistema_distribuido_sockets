@@ -359,3 +359,10 @@ Las pruebas cubren:
 2. **Caída de un Worker**: RabbitMQ no recibe el `basic_ack` de la tarea en curso. Al desconectarse el canal AMQP, la tarea es devuelta automáticamente a la cola (`requeue=True`) y tomada por otro worker saludable.
 3. **Picos de Demanda (Backpressure)**: La cola RabbitMQ amortigua el tráfico absorbiendo miles de tareas en cola mientras los workers procesan a capacidad nominal constante sin agotar los recursos del servidor socket.
 4. **Almacenamiento Separado**: PostgreSQL maneja consultas ACID ultrarrápidas de índices y estado, mientras que S3 absorbe los GBs de datos binarios resultantes.
+
+
+<div align="center">
+            <img src="https://i.ibb.co/SDCBhGd9/ifts29.png" width="30" height="30" alt="ifts-29"/>
+            <p> IFTS N.º 29</p>
+            <p> Tecnicatura Superior en Desarrollo de Software · Programación sobre Redes · 2026</p>
+</div>
